@@ -33,7 +33,7 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 class="inline-block px-6 py-3 text-base font-bold text-black transition-all duration-300 transform shadow-2xl bg-lbyellow hover:bg-yellow-500 hover:scale-105 hover:shadow-[0_8px_32px_0_rgba(251,185,36,0.4)] sm:px-8 sm:py-4 sm:text-lg">
-                Start Your Journey <i class="ml-2 ti ti-arrow-right"></i>
+                Start Your Journey <i class="ml-2 text-black ti ti-arrow-right"></i>
             </a>
         </div>
     </div>
@@ -68,11 +68,11 @@
                     <div class="swiper-slide">
                         <div class="flex flex-col h-full p-8 text-center transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-lbyellow/40 hover:shadow-[0_8px_32px_0_rgba(251,185,36,0.2)]">
                             <div class="flex items-center justify-center w-20 h-20 mx-auto mb-6 rounded-xl backdrop-blur-md bg-lbyellow/20 border border-lbyellow/30">
-                                <i class="text-5xl ti ti-award text-lbyellow drop-shadow-[0_2px_10px_rgba(251,185,36,0.5)]"></i>
+                                <i class="text-5xl ti ti-steering-wheel text-lbyellow drop-shadow-[0_2px_10px_rgba(251,185,36,0.5)]"></i>
                             </div>
-                            <h3 class="mb-4 text-xl font-bold text-white">Premium Service</h3>
+                            <h3 class="mb-4 text-xl font-bold text-white">Expert Drivers</h3>
                             <p class="text-gray-300">
-                                TripAdvisor Choice Award 2025 with 4.9/5 rating from 2,800+ verified reviews
+                                All our drivers are highly trained and experienced, with a focus on safety and customer service
                             </p>
                         </div>
                     </div>
@@ -80,11 +80,11 @@
                     <div class="swiper-slide">
                         <div class="flex flex-col h-full p-8 text-center transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-lbyellow/40 hover:shadow-[0_8px_32px_0_rgba(251,185,36,0.2)]">
                             <div class="flex items-center justify-center w-20 h-20 mx-auto mb-6 rounded-xl backdrop-blur-md bg-lbyellow/20 border border-lbyellow/30">
-                                <i class="text-5xl ti ti-users text-lbyellow drop-shadow-[0_2px_10px_rgba(251,185,36,0.5)]"></i>
+                                <i class="text-5xl ti ti-car text-lbyellow drop-shadow-[0_2px_10px_rgba(251,185,36,0.5)]"></i>
                             </div>
-                            <h3 class="mb-4 text-xl font-bold text-white">Expert Local Guides</h3>
+                            <h3 class="mb-4 text-xl font-bold text-white">Luxury Vehicles</h3>
                             <p class="text-gray-300">
-                                Licensed guides certified by Indonesian Ministry of Environment with 9+ years experience
+                                Our fleet includes the latest models of luxury cars, fully equipped with modern amenities for a premium experience
                             </p>
                         </div>
                     </div>
@@ -92,11 +92,11 @@
                     <div class="swiper-slide">
                         <div class="flex flex-col h-full p-8 text-center transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-lbyellow/40 hover:shadow-[0_8px_32px_0_rgba(251,185,36,0.2)]">
                             <div class="flex items-center justify-center w-20 h-20 mx-auto mb-6 rounded-xl backdrop-blur-md bg-lbyellow/20 border border-lbyellow/30">
-                                <i class="text-5xl ti ti-ship text-lbyellow drop-shadow-[0_2px_10px_rgba(251,185,36,0.5)]"></i>
+                                <i class="text-5xl ti ti-clock text-lbyellow drop-shadow-[0_2px_10px_rgba(251,185,36,0.5)]"></i>
                             </div>
-                            <h3 class="mb-4 text-xl font-bold text-white">Luxury Fleet</h3>
+                            <h3 class="mb-4 text-xl font-bold text-white">Reliable & On-Time</h3>
                             <p class="text-gray-300">
-                                Premium speedboats and traditional Phinisi boats with modern amenities and safety equipment
+                                We value your time. Expect punctual service every time, ensuring you reach your destination without stress
                             </p>
                         </div>
                     </div>
@@ -108,7 +108,7 @@
                             </div>
                             <h3 class="mb-4 text-xl font-bold text-white">Tailored Experiences</h3>
                             <p class="text-gray-300">
-                                Customizable itineraries designed around your preferences, fitness level, and schedule
+                                We offer personalized transportation services, from airport transfers to full-day tours, to match your exact preferences
                             </p>
                         </div>
                     </div>
@@ -143,7 +143,8 @@
                                 }
                                 ?>
                                 <img src="<?php echo esc_url($day_trip_img); ?>"
-                                    alt="Padar Island Day Trip"
+                                    alt="Luxury Car Rental Bali"
+                                    title="Luxury Car Rental Bali"
                                     class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110">
                                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
                             </div>
@@ -159,7 +160,7 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="inline-block px-6 py-3 text-sm font-bold text-black transition-all duration-300 bg-lbyellow hover:bg-yellow-500 hover:shadow-[0_4px_16px_0_rgba(251,185,36,0.4)]">
-                                    Book Now <i class="ml-2 ti ti-arrow-right"></i>
+                                    Book Now <i class="ml-2 text-black ti ti-arrow-right"></i>
                                 </a>
                             </div>
                         </div>
@@ -175,7 +176,8 @@
                                 }
                                 ?>
                                 <img src="<?php echo esc_url($liveaboard_img); ?>"
-                                    alt="Komodo Liveaboard Tours"
+                                    alt="Private Chauffeur Service"
+                                    title="Private Chauffeur Service"
                                     class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110">
                                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
                             </div>
@@ -191,7 +193,7 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="inline-block px-6 py-3 text-sm font-bold text-black transition-all duration-300 bg-lbyellow hover:bg-yellow-500">
-                                    Book Now <i class="ml-2 ti ti-arrow-right"></i>
+                                    Book Now <i class="ml-2 text-black ti ti-arrow-right"></i>
                                 </a>
                             </div>
                         </div>
@@ -207,7 +209,8 @@
                                 }
                                 ?>
                                 <img src="<?php echo esc_url($honeymoon_img); ?>"
-                                    alt="Honeymoon Tours Padar Island"
+                                    alt="VIP Airport Transfers"
+                                    title="VIP Airport Transfers"
                                     class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110">
                                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
                             </div>
@@ -223,7 +226,7 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="inline-block px-6 py-3 text-sm font-bold text-black transition-all duration-300 bg-lbyellow hover:bg-yellow-500">
-                                    Book Now <i class="ml-2 ti ti-arrow-right"></i>
+                                    Book Now <i class="ml-2 text-black ti ti-arrow-right"></i>
                                 </a>
                             </div>
                         </div>
@@ -239,7 +242,8 @@
                                 }
                                 ?>
                                 <img src="<?php echo esc_url($private_charter_img); ?>"
-                                    alt="Private Boat Charter"
+                                    alt="Luxury Limousine Hire"
+                                    title="Luxury Limousine Hire"
                                     class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110">
                                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
                             </div>
@@ -255,7 +259,7 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="inline-block px-6 py-3 text-sm font-bold text-black transition-all duration-300 bg-lbyellow hover:bg-yellow-500">
-                                    Book Now <i class="ml-2 ti ti-arrow-right"></i>
+                                    Book Now <i class="ml-2 text-black ti ti-arrow-right"></i>
                                 </a>
                             </div>
                         </div>
@@ -272,7 +276,8 @@
                                 }
                                 ?>
                                 <img src="<?php echo esc_url($family_tour_img); ?>"
-                                    alt="Family Tours Komodo"
+                                    alt="Event Transport Solutions"
+                                    title="Event Transport Solutions"
                                     class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110">
                                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
                             </div>
@@ -288,7 +293,7 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="inline-block px-6 py-3 text-sm font-bold text-black transition-all duration-300 bg-lbyellow hover:bg-yellow-500">
-                                    Book Now <i class="ml-2 ti ti-arrow-right"></i>
+                                    Book Now <i class="ml-2 text-black ti ti-arrow-right"></i>
                                 </a>
                             </div>
                         </div>
@@ -304,7 +309,8 @@
                                 }
                                 ?>
                                 <img src="<?php echo esc_url($photography_tour_img); ?>"
-                                    alt="Photography Tours Padar"
+                                    alt="Full Day Tours"
+                                    title="Full Day Tours"
                                     class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110">
                                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent"></div>
                             </div>
@@ -320,7 +326,7 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     class="inline-block px-6 py-3 text-sm font-bold text-black transition-all duration-300 bg-lbyellow hover:bg-yellow-500">
-                                    Book Now <i class="ml-2 ti ti-arrow-right"></i>
+                                    Book Now <i class="ml-2 text-black ti ti-arrow-right"></i>
                                 </a>
                             </div>
                         </div>
@@ -338,10 +344,10 @@
     <div class="container px-4 mx-auto md:px-8">
         <div class="mb-12 text-center md:mb-16">
             <h2 class="mb-6 text-3xl font-bold text-white md:text-5xl">
-                Explore <span class="text-lbyellow drop-shadow-[0_2px_10px_rgba(251,185,36,0.3)]">Komodo National Park</span>
+                Explore <span class="text-lbyellow drop-shadow-[0_2px_10px_rgba(251,185,36,0.3)]">Beautiful Bali</span>
             </h2>
             <p class="max-w-3xl mx-auto text-base leading-relaxed text-gray-300 md:text-lg">
-                Discover the most breathtaking destinations in Indonesia's marine paradise
+                Discover the most breathtaking destinations in Indonesia's Island of the Gods
             </p>
         </div>
 
@@ -356,33 +362,33 @@
                     $gallery_images = array(
                         array(
                             'url' => home_url() . '/wp-content/uploads/2025/08/padar-viewpoint.webp',
-                            'alt' => 'Padar Island Viewpoint',
-                            'title' => 'The Iconic Tri-Colored Beaches of Padar Island'
+                            'alt' => 'Tanah Lot Temple',
+                            'title' => 'Iconic Sea Temple at Sunset'
                         ),
                         array(
                             'url' => home_url() . '/wp-content/uploads/2025/08/pink-beach.webp',
-                            'alt' => 'Pink Beach Komodo',
-                            'title' => 'Snorkeling Paradise at Pink Beach'
+                            'alt' => 'Uluwatu Temple',
+                            'title' => 'Clifftop Temple with Ocean Views'
                         ),
                         array(
                             'url' => home_url() . '/wp-content/uploads/2025/08/komodo-dragon.webp',
-                            'alt' => 'Komodo Dragons',
-                            'title' => 'Encounter the Legendary Komodo Dragons'
+                            'alt' => 'Tegallalang Rice Terraces',
+                            'title' => 'Stunning UNESCO Heritage Landscape'
                         ),
                         array(
                             'url' => home_url() . '/wp-content/uploads/2025/08/manta-ray.webp',
-                            'alt' => 'Manta Point',
-                            'title' => 'Swimming with Majestic Manta Rays'
+                            'alt' => 'Nusa Penida',
+                            'title' => 'Crystal Clear Waters and Dramatic Cliffs'
                         ),
                         array(
                             'url' => home_url() . '/wp-content/uploads/2025/08/rinca-island.webp',
-                            'alt' => 'Rinca Island',
-                            'title' => 'Wildlife Trekking at Rinca Island'
+                            'alt' => 'Seminyak Beach',
+                            'title' => 'Luxury Beachfront Destination'
                         ),
                         array(
                             'url' => home_url() . '/wp-content/uploads/2025/08/labuan-bajo.webp',
-                            'alt' => 'Labuan Bajo',
-                            'title' => 'Gateway to Komodo National Park'
+                            'alt' => 'Ubud',
+                            'title' => 'Cultural Heart of Bali'
                         )
                     );
                 }
@@ -411,6 +417,192 @@
         </div>
     </div>
 </section>
+
+<!-- How It Works Section -->
+<section class="relative py-12 bg-gradient-to-b from-black via-gray-900 to-black md:py-20">
+    <div class="container px-4 mx-auto md:px-8">
+        <div class="mb-12 text-center md:mb-16">
+            <h2 class="mb-6 text-3xl font-bold text-white md:text-5xl">
+                How It <span class="text-lbyellow drop-shadow-[0_2px_10px_rgba(251,185,36,0.3)]">Works</span>
+            </h2>
+        </div>
+
+        <div class="grid gap-8 md:grid-cols-3">
+            <div class="p-8 text-center transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-lbyellow/40">
+                <div class="flex items-center justify-center w-16 h-16 mx-auto mb-6 rounded-full bg-lbyellow/20 border border-lbyellow/30">
+                    <span class="text-2xl font-bold text-lbyellow">1</span>
+                </div>
+                <h3 class="mb-4 text-xl font-bold text-white">Choose Your Service</h3>
+                <p class="text-gray-300">From private transfers to luxury car rentals, select the service that best suits your needs. We offer flexible options for every occasion.</p>
+            </div>
+
+            <div class="p-8 text-center transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-lbyellow/40">
+                <div class="flex items-center justify-center w-16 h-16 mx-auto mb-6 rounded-full bg-lbyellow/20 border border-lbyellow/30">
+                    <span class="text-2xl font-bold text-lbyellow">2</span>
+                </div>
+                <h3 class="mb-4 text-xl font-bold text-white">Easy Booking</h3>
+                <p class="text-gray-300">Booking your transport with us is quick and simple. Use our online booking system or get in touch with us for personalized assistance from our team.</p>
+            </div>
+
+            <div class="p-8 text-center transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-lbyellow/40">
+                <div class="flex items-center justify-center w-16 h-16 mx-auto mb-6 rounded-full bg-lbyellow/20 border border-lbyellow/30">
+                    <span class="text-2xl font-bold text-lbyellow">3</span>
+                </div>
+                <h3 class="mb-4 text-xl font-bold text-white">Enjoy Your Luxury Journey</h3>
+                <p class="text-gray-300">Our professional drivers will meet you at the designated location, ensuring your ride is comfortable, safe, and on time.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="relative py-12 bg-black md:py-20">
+    <div class="container px-4 mx-auto md:px-8">
+        <div class="mb-12 text-center md:mb-16">
+            <h2 class="mb-6 text-3xl font-bold text-white md:text-5xl">
+                Customer <span class="text-lbyellow drop-shadow-[0_2px_10px_rgba(251,185,36,0.3)]">Testimonials</span>
+            </h2>
+        </div>
+
+        <div class="swiper testimonialSwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="p-8 transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-lbyellow/40 h-full">
+                        <div class="flex items-center mb-4">
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                        </div>
+                        <p class="mb-4 italic text-gray-300">"A flawless experience! The private chauffeur was friendly, professional, and made our trip unforgettable. Highly recommend Bali Luxury Transport!"</p>
+                        <p class="font-bold text-lbyellow">– Elena D., Australia</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="p-8 transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-lbyellow/40 h-full">
+                        <div class="flex items-center mb-4">
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                        </div>
+                        <p class="mb-4 italic text-gray-300">"Bali Luxury Transport made our honeymoon extra special. The car was stunning, and the driver was fantastic. Couldn't have asked for a better experience!"</p>
+                        <p class="font-bold text-lbyellow">– John and Maria T., USA</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="p-8 transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-lbyellow/40 h-full">
+                        <div class="flex items-center mb-4">
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                        </div>
+                        <p class="mb-4 italic text-gray-300">"Expert drivers and luxury vehicles made our corporate event transport seamless. Reliable, on-time, and professional service throughout. Will definitely use again!"</p>
+                        <p class="font-bold text-lbyellow">– Michael S., Singapore</p>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <div class="p-8 transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:bg-white/10 hover:border-lbyellow/40 h-full">
+                        <div class="flex items-center mb-4">
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                            <i class="text-lbyellow ti ti-star-filled"></i>
+                        </div>
+                        <p class="mb-4 italic text-gray-300">"The VIP airport transfer was perfect! Driver was waiting with a sign, helped with luggage, and the car was immaculate. Best way to start our Bali vacation!"</p>
+                        <p class="font-bold text-lbyellow">– Sarah K., United Kingdom</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="relative py-12 bg-gradient-to-b from-black via-gray-900 to-black md:py-20">
+    <div class="container px-4 mx-auto md:px-8">
+        <div class="mb-12 text-center md:mb-16">
+            <h2 class="mb-6 text-3xl font-bold text-white md:text-5xl">
+                Frequently Asked <span class="text-lbyellow drop-shadow-[0_2px_10px_rgba(251,185,36,0.3)]">Questions</span>
+            </h2>
+        </div>
+
+        <div class="max-w-3xl mx-auto space-y-4" id="faqAccordion">
+            <div class="overflow-hidden transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:border-lbyellow/40 faq-item">
+                <button class="flex items-center justify-between w-full p-6 text-left faq-trigger" onclick="toggleFaq(this)">
+                    <h3 class="text-lg font-bold text-lbyellow">How do I book my transport?</h3>
+                    <i class="text-xl transition-transform duration-300 ti ti-chevron-down text-lbyellow faq-icon"></i>
+                </button>
+                <div class="faq-content" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out;">
+                    <p class="px-6 pb-6 text-gray-300">Booking is easy through our website. Select the service you need and choose your preferred date and time. Alternatively, contact us directly via WhatsApp for personalized bookings.</p>
+                </div>
+            </div>
+
+            <div class="overflow-hidden transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:border-lbyellow/40 faq-item">
+                <button class="flex items-center justify-between w-full p-6 text-left faq-trigger" onclick="toggleFaq(this)">
+                    <h3 class="text-lg font-bold text-lbyellow">Are the vehicles equipped with Wi-Fi?</h3>
+                    <i class="text-xl transition-transform duration-300 ti ti-chevron-down text-lbyellow faq-icon"></i>
+                </button>
+                <div class="faq-content" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out;">
+                    <p class="px-6 pb-6 text-gray-300">Yes, all our luxury vehicles come with high-speed Wi-Fi for your convenience.</p>
+                </div>
+            </div>
+
+            <div class="overflow-hidden transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:border-lbyellow/40 faq-item">
+                <button class="flex items-center justify-between w-full p-6 text-left faq-trigger" onclick="toggleFaq(this)">
+                    <h3 class="text-lg font-bold text-lbyellow">Can I rent a car for more than one day?</h3>
+                    <i class="text-xl transition-transform duration-300 ti ti-chevron-down text-lbyellow faq-icon"></i>
+                </button>
+                <div class="faq-content" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out;">
+                    <p class="px-6 pb-6 text-gray-300">Absolutely! We offer daily and extended rentals to suit your travel needs.</p>
+                </div>
+            </div>
+
+            <div class="overflow-hidden transition-all duration-300 rounded-2xl backdrop-blur-xl bg-white/5 border border-white/10 hover:border-lbyellow/40 faq-item">
+                <button class="flex items-center justify-between w-full p-6 text-left faq-trigger" onclick="toggleFaq(this)">
+                    <h3 class="text-lg font-bold text-lbyellow">What should I do if my flight is delayed?</h3>
+                    <i class="text-xl transition-transform duration-300 ti ti-chevron-down text-lbyellow faq-icon"></i>
+                </button>
+                <div class="faq-content" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out;">
+                    <p class="px-6 pb-6 text-gray-300">We monitor flight arrivals and adjust our pickup times accordingly. Just let us know if your schedule changes, and we'll take care of the rest.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+function toggleFaq(button) {
+    const faqItem = button.parentElement;
+    const content = faqItem.querySelector('.faq-content');
+    const icon = button.querySelector('.faq-icon');
+    const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+
+    // Close all other FAQ items
+    document.querySelectorAll('.faq-item').forEach(item => {
+        const itemContent = item.querySelector('.faq-content');
+        const itemIcon = item.querySelector('.faq-icon');
+        itemContent.style.maxHeight = '0px';
+        itemIcon.style.transform = 'rotate(0deg)';
+        item.classList.remove('bg-white/10');
+    });
+
+    // Toggle current item
+    if (!isOpen) {
+        content.style.maxHeight = content.scrollHeight + 'px';
+        icon.style.transform = 'rotate(180deg)';
+        faqItem.classList.add('bg-white/10');
+    }
+}
+</script>
 
 <!-- Car Hire Section -->
 <section class="relative py-4 bg-gradient-to-b from-black via-gray-900 to-black md:py-8">
@@ -582,7 +774,6 @@
     </div>
 </section>
 
-
 <!-- Final CTA -->
 <section class="relative py-16 overflow-hidden md:py-24" id="contact">
     <?php
@@ -593,7 +784,8 @@
     ?>
     <div class="absolute inset-0 opacity-20">
         <img src="<?php echo esc_url($cta_bg_img); ?>"
-            alt="Padar Island Sunset"
+            alt="Bali Luxury Transport - Book Now"
+            title="Book Your Luxury Transport Today"
             class="object-cover w-full h-full">
     </div>
     <div class="absolute inset-0 bg-gradient-to-r via-black/60 to-black/[0.8]" style="--tw-bg-opacity: 0.8"></div>
@@ -610,7 +802,7 @@
             target="_blank"
             rel="noopener noreferrer"
             class="inline-block px-8 py-4 text-lg font-bold text-black transition-all duration-300 transform bg-lbyellow hover:bg-yellow-500 hover:scale-105">
-            Book Your Luxury Transport <i class="ml-2 ti ti-arrow-right"></i>
+            Book Your Luxury Transport <i class="ml-2 text-black ti ti-arrow-right"></i>
         </a>
     </div>
 </section>

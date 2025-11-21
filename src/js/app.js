@@ -327,6 +327,30 @@ class ThemeApp {
         },
       });
     }
+
+    const testimonialSwiper = document.querySelector(".testimonialSwiper");
+    if (testimonialSwiper) {
+      const swiperInstance = new Swiper(".testimonialSwiper", {
+        modules: [Navigation, Pagination, Autoplay],
+
+        slidesPerView: 1,
+        spaceBetween: 20,
+        centeredSlides: false,
+        loop: true,
+
+        autoplay: {
+          delay: 5000,
+          disableOnInteraction: false,
+        },
+
+        breakpoints: {
+          768: {
+            slidesPerView: 2,
+            spaceBetween: 25,
+          },
+        },
+      });
+    }
   }
 
   initPhotoSwipe() {
